@@ -248,4 +248,3 @@ runs/*
 .claude/
 .github/agents/
 src/logs/*
-_bmad/
